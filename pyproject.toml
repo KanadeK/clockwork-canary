@@ -8,7 +8,7 @@ version = "0.1.1"
 description = "Audit scheduled GitHub Actions for DST surprises, load spikes, collisions, and runner-minute risk."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "MIT"
+license = { file = "LICENSE" }
 authors = [{ name = "KanadeK" }]
 keywords = [
   "cron",

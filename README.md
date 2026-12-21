@@ -8,7 +8,7 @@
 [![CodeQL](https://github.com/KanadeK/clockwork-canary/actions/workflows/codeql.yml/badge.svg)](https://github.com/KanadeK/clockwork-canary/actions/workflows/codeql.yml)
 [![Release](https://img.shields.io/github/v/release/KanadeK/clockwork-canary)](https://github.com/KanadeK/clockwork-canary/releases/latest)
 [![Python 3.11–3.13](https://img.shields.io/badge/python-3.11%E2%80%933.13-3776ab)](https://www.python.org/)
-[![MIT](https://img.shields.io/badge/license-MIT-f0b429)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **See when every scheduled GitHub Action really runs—before DST, load spikes, collisions, or runner minutes surprise you.**
 
